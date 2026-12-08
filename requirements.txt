@@ -1,0 +1,13 @@
+torch==2.9.1
+transformers==4.56.1
+datasets
+accelerate
+safetensors
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+ipykernel
+ipywidgets
+tqdm

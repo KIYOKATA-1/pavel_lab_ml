@@ -1,0 +1,56 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets
+data/
+*.csv
+
+# DistilBERT models and checkpoints
+distilbert_results/
+distilbert_v2/
+distilbert_128_backup/
+final_distilbert/
+final_distilbert_v2/
+checkpoint-*/
+
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.h5
+*.keras
+*.ckpt
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Training logs
+logs/
+runs/
+wandb/
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
